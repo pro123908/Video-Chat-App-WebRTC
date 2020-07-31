@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon server",
-    "start": "node server",
+    "dev": "node init && nodemon server",
+    "start": "node init && node server",
     "peer-server": "node peer"
   },
   "keywords": [],
